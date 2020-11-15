@@ -1,4 +1,4 @@
-Welcome to the mylibft_ecole42 wiki!
+Welcome to the mylibft_ecole42 wiki!<br/>
 this is my very first project where i emulate behavior some standard C functions <br/>
 and some additional functions like
 ft_rgb_to_int <br/>
