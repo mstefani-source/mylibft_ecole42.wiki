@@ -6,4 +6,7 @@ ft_vectorsub<br/>
 ft_vectoradd<br/>
 etc<br/>
 
+not of all functions i made by my self <br/>
+some code was borrowed from internet and of course from github.
+
 those functions born while i did deep dive to graphics.
